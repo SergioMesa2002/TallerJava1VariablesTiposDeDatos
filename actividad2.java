@@ -12,7 +12,6 @@ public class actividad2 {
 
         String nombre, edad, nacionalidad, ocupacion, salario;
 
-
         System.out.print("Ingrese el nombre ");
         nombre = scanner.nextLine();
 
